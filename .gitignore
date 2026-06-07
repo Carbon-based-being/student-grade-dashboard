@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Generated files
+students.json
+*.png
+*.pdf
+class_grades_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
