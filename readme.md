@@ -34,8 +34,8 @@ grade-dashboard/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/grade-dashboard.git
-cd grade-dashboard
+git clone https://github.com/Eddereck-Arian/student-grade-dashboard.git
+cd student-grade-dashboard
 ```
 
 ### 2. Install dependencies
